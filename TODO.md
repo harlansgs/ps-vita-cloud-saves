@@ -1,0 +1,4 @@
+1. review code, update for best practices (*re-organize into appropriate files*, simple venv setup for default install with requirements.txt, simple run.sh / argparse that takes user through first time setup, default config.json is not present or missing required defaults, flake8 githook, etc)
+2. update readme with more information about current state of codebase, keeping the same succinct style. Need a simple setup section, fill in "Adding devices, synchronization paths" in how-to
+3. add some CSS / basic React for a more appealing Web UI
+4. optional/maybe: "true" cloud support through google drive connection? simple one-click connect to google account?
